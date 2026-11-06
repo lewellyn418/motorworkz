@@ -7,6 +7,12 @@
 .mission-copy{max-width:680px;padding-top:8px;}
 .mission-copy p{margin:0 0 20px;font-size:16px;line-height:1.7;color:#4b4d50;}
 .mission-copy p:last-child{margin-bottom:0;font-weight:700;color:var(--dark);}
+.facebook-section{background:var(--yellow);color:#151515;}
+.facebook-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-top:72px;padding-bottom:72px;}
+.facebook-section .eyebrow{color:#151515;}
+.facebook-section h2{margin:18px 0 0;color:#151515;font-size:clamp(38px,5vw,72px);}
+.facebook-section .btn-light{background:#151515;color:var(--yellow);}
+@media (max-width:800px){.facebook-inner{align-items:flex-start;flex-direction:column;padding-top:56px;padding-bottom:56px;}}
 .brand-mark{width:80px;height:80px;padding:0;background:none;transform:none;object-fit:cover;border-radius:12px;}
 @media (max-width:800px){.mission-inner{grid-template-columns:1fr;gap:32px;padding-top:64px;padding-bottom:64px;}.mission-heading h2{font-size:42px;}.mission-copy p{font-size:15px;}}
 .capabilities{background:var(--dark);color:#fff;}
