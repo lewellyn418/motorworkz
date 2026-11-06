@@ -1,7 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
 .tow .service-photo{background-image:url('/motor-workz/tow-truck.png') !important;}
 .diagnostic .service-photo{background-image:url('/motor-workz/diagnostic-machine.png') !important;}
+.mission{background:var(--cream);color:var(--dark);border-top:1px solid #d9d7d0;border-bottom:1px solid #d9d7d0;}
+.mission-inner{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;padding-top:96px;padding-bottom:96px;}
+.mission-heading h2{margin:18px 0 0;font-size:clamp(38px,5vw,72px);}
+.mission-copy{max-width:680px;padding-top:8px;}
+.mission-copy p{margin:0 0 20px;font-size:16px;line-height:1.7;color:#4b4d50;}
+.mission-copy p:last-child{margin-bottom:0;font-weight:700;color:var(--dark);}
 .brand-mark{width:80px;height:80px;padding:0;background:none;transform:none;object-fit:cover;border-radius:12px;}
+@media (max-width:800px){.mission-inner{grid-template-columns:1fr;gap:32px;padding-top:64px;padding-bottom:64px;}.mission-heading h2{font-size:42px;}.mission-copy p{font-size:15px;}}
 .capabilities{background:var(--dark);color:#fff;}
 .capabilities-inner{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px;}
 .capabilities h2{margin:18px 0 0;color:#fff;}
